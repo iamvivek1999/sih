@@ -1,0 +1,22 @@
+{
+  "name": "pm-internship-system",
+  "version": "1.0.0",
+  "description": "Full-stack web-based system for PM Internship Scheme with AI-powered matchmaking",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "ai": "cd ai-service && python app.py",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "test": "cd server && npm test",
+    "setup": "npm install && cd server && npm install && cd ../client && npm install && cd ../ai-service && pip install -r requirements.txt"
+  },
+  "keywords": ["internship", "matchmaking", "ai", "react", "nodejs", "postgresql"],
+  "author": "PM Internship System",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
